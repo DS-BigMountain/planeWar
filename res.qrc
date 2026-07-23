@@ -1,0 +1,16 @@
+<RCC>
+    <qresource prefix="/">
+        <file>res/backGround.png</file>
+        <file>res/baoZha.png</file>
+        <file>res/boom.mp3</file>
+        <file>res/difang.png</file>
+        <file>res/difangZidan.png</file>
+        <file>res/main.png</file>
+        <file>res/mainZidan.png</file>
+        <file>res/ico.png</file>
+        <file>res/1.png</file>
+        <file>res/2.png</file>
+        <file>res/3.png</file>
+        <file>res/bgm.mp3</file>
+    </qresource>
+</RCC>
